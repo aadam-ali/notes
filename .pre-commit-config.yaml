@@ -15,4 +15,4 @@ repos:
     hooks:
       - id: conventional-pre-commit
         stages: [commit-msg]
-        args: [feat, docs, chore, ci, post]
+        args: [feat, docs, chore, ci, post, fix]
