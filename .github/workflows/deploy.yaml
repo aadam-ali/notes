@@ -4,6 +4,11 @@ on:
   workflow_dispatch:
   push:
     branches: ['main']
+    paths-ignore:
+      - '.pre-commit-config.yaml'
+      - 'README.md'
+      - 'docker-compose.yaml'
+      - 'mise.toml'
 
 permissions:
   contents: read
