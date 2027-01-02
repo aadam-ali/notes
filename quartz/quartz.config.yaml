@@ -1,6 +1,6 @@
 configuration:
   pageTitle: notes
-  pageTitleSuffix: " - Aadam Ali"
+  pageTitleSuffix: " - Aadam's Notes"
   enableSPA: true
   enablePopovers: true
   locale: en-GB

@@ -1,3 +1,6 @@
+---
+title: 'Home'
+---
 <h1 align="center">Aadam's Notes</h1>
 
 
